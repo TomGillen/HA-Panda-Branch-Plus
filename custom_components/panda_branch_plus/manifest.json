@@ -1,7 +1,6 @@
 {
   "domain": "panda_branch_plus",
   "name": "Panda Branch Plus",
-  "version": "1.0.0",
   "codeowners": [
     "@TomGillen"
   ],
@@ -12,5 +11,6 @@
   "issue_tracker": "https://github.com/TomGillen/HA-Panda-Branch-Plus/issues",
   "requirements": [
     "aiohttp"
-  ]
+  ],
+  "version": "1.0.0"
 }
