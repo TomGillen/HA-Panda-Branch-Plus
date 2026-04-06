@@ -21,6 +21,7 @@ class PandaBranchPlusAPI:
         self._power_states = {}
         self._listeners = {}
         self._epoch = 0
+        self._connection_task = None
 
         self.device = {}
 
@@ -61,7 +62,9 @@ class PandaBranchPlusAPI:
         """Connect to the device and start monitoring power states."""
         self.disconnect()
         initialized_future = asyncio.Future()
-        asyncio.create_task(self._monitor_power_states(initialized_future))
+        self._connection_task = asyncio.create_task(
+            self._monitor_power_states(initialized_future)
+        )
         return await initialized_future
 
     def disconnect(self) -> None:
