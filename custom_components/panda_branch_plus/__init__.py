@@ -19,7 +19,8 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     api = PandaBranchPlusAPI(ip_address)
 
     if not await api.connect():
-        raise ConfigEntryNotReady(f"Failed to connect to {ip_address}")
+        msg = f"Failed to connect to {ip_address}"
+        raise ConfigEntryNotReady(msg)
 
     hass.data.setdefault(DOMAIN, {})
     hass.data[DOMAIN][entry.entry_id] = api
