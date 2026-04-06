@@ -1,0 +1,16 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configure Test Integration",
+        "description": "Enter the device's IP address",
+        "data": {
+          "ip_address": "Device IP address"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to the device"
+    }
+  }
+}

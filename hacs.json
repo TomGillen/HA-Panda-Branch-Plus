@@ -1,0 +1,6 @@
+{
+  "name": "Panda Branch Plus",
+  "hide_default_branch": true,
+  "homeassistant": "2026.2.1",
+  "render_readme": true
+}
